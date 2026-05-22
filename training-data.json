@@ -1,0 +1,246 @@
+{
+  "version": "1.0",
+  "updated": "2026-05-22",
+  "pitch": {
+    "official": "Hey \u2014 so here's the deal. Right now, buyers are pulling up to your listings at 9 o'clock at night, scanning your sign, and Zillow is collecting that lead and selling it back to you for $150. That's your buyer. We fix that. QR Buddy puts a small verified sign under your existing yard sign \u2014 buyer scans it, they get an instant mobile experience with photos, a mortgage calculator, and a 24/7 AI that answers their questions. And the whole time they're browsing \u2014 what they looked at, what they asked, how long they spent on the calculator \u2014 we're capturing all of it silently. When they're ready, you get a text alert with their full intent profile. Not just a name and a number \u2014 you know exactly what they care about before you ever say hello. Setup is 15 minutes. Thirty-day money-back guarantee. $299 a month. No more paying for your own leads."
+  },
+  "objections": [
+    "I already use Zillow Premier Agent. Why would I switch to QR codes?",
+    "I'm already getting leads from Facebook ads. I don't need another tool.",
+    "I have a really solid CRM. How is this different from what I'm already doing?",
+    "$299 a month sounds expensive. What's my actual ROI?",
+    "I'm already spending too much on tools. I need to cut costs, not add them.",
+    "Implementation sounds complicated. I don't have time to learn something new.",
+    "What's the setup process like? I'm terrible with tech.",
+    "QR codes feel old to me. Aren't buyers just going to Zillow anyway?",
+    "I don't think buyers actually use QR codes. I've never seen one scanned.",
+    "You're tracking buyer behavior before they opt in \u2014 is that even legal?",
+    "What about privacy? Are you sharing buyer data with anyone?",
+    "I don't have time to manage another dashboard or tool.",
+    "How do I know this actually works? Do you have case studies?",
+    "I've tried new tech tools before and they never move the needle.",
+    "Why should I pay $299 when there are cheaper options out there?",
+    "How does this compare to what my brokerage already provides?",
+    "What if this doesn't integrate with my MLS or my CRM?",
+    "What if none of my listings get any scans? Am I just wasting money?",
+    "My signs are in low-traffic areas. Will this even work for me?",
+    "I'm skeptical this will actually help me close more deals.",
+    "I'm not really looking to add another monthly subscription right now.",
+    "My broker handles my marketing. I don't make those decisions.",
+    "I already use Zillow. Why would I need this?",
+    "This sounds expensive for what it does.",
+    "I just don't think QR codes are relevant anymore."
+  ],
+  "personas": [
+    {
+      "id": "MIKE",
+      "name": "Mike",
+      "emoji": "\ud83c\udfa9",
+      "desc": "8-yr agent, Zillow user, skeptical of new tech",
+      "difficulty": "Medium",
+      "stars": 3
+    },
+    {
+      "id": "JANET",
+      "name": "Janet",
+      "emoji": "\ud83d\udc69\u200d\ud83d\udcbc",
+      "desc": "12-yr veteran, tight CRM, protective of her time",
+      "difficulty": "Hard",
+      "stars": 4
+    },
+    {
+      "id": "DAVID",
+      "name": "David",
+      "emoji": "\ud83d\udcbc",
+      "desc": "High-volume broker, demands ROI data",
+      "difficulty": "Very Hard",
+      "stars": 5
+    },
+    {
+      "id": "LISA",
+      "name": "Lisa",
+      "emoji": "\ud83c\udf31",
+      "desc": "2-yr agent, budget-conscious, open to tech",
+      "difficulty": "Easy",
+      "stars": 2
+    }
+  ],
+  "quiz_mcq": [
+    {
+      "q": "What does Ghost Data capture BEFORE a buyer identifies themselves?",
+      "opts": [
+        "Their name and phone from a lead form",
+        "Photo views, calculator use, SAGE AI conversations, and time on page",
+        "Their MLS saved searches",
+        "Their credit score and mortgage status"
+      ],
+      "a": 1,
+      "ex": "Ghost Data is anonymous behavioral tracking \u2014 photos, calculator interactions, SAGE AI chat, time on page \u2014 all before opt-in."
+    },
+    {
+      "q": "What does OTP stand for and why does it matter for compliance?",
+      "opts": [
+        "Online Tracking Protocol \u2014 logs behavior",
+        "One-Time Password \u2014 encrypts data",
+        "One-Time Passcode \u2014 buyer's explicit opt-in consent for TCPA/CCPA compliance",
+        "Optional Targeting Parameter \u2014 ad retargeting"
+      ],
+      "a": 2,
+      "ex": "OTP (One-Time Passcode) is the 4-digit SMS code = buyer's explicit consent. Makes QR Buddy TCPA and CCPA compliant."
+    },
+    {
+      "q": "What is the key difference between SAGE AI and ARIA?",
+      "opts": [
+        "SAGE scores leads; ARIA answers buyers",
+        "SAGE is buyer-facing (Home Spotlight chat); ARIA is agent-facing (dashboard AI)",
+        "SAGE handles pricing; ARIA handles scheduling",
+        "They are the same system"
+      ],
+      "a": 1,
+      "ex": "SAGE AI = buyer-facing 24/7 chat on Home Spotlight. ARIA = agent dashboard AI that interprets ghost data and drafts follow-ups."
+    },
+    {
+      "q": "How long does a typical QR Buddy setup take?",
+      "opts": [
+        "1\u20132 hours",
+        "A full business day",
+        "3\u20135 business days",
+        "Under 15\u201320 minutes \u2014 white glove also available"
+      ],
+      "a": 3,
+      "ex": "Setup is 15\u201320 minutes: export MLS CSV, upload to QR Buddy, done. White-glove option available."
+    },
+    {
+      "q": "What are the two QR Buddy Realty pricing options?",
+      "opts": [
+        "$199/month or $999/6mo",
+        "$299/month or $1,500/6mo (includes 1 free month)",
+        "$149/month or $799/6mo",
+        "$249/month or $1,200/6mo"
+      ],
+      "a": 1,
+      "ex": "Month-to-month: $299/month. 6-month plan: $1,500 \u2014 saves $294, includes 1 free month, rate locked."
+    },
+    {
+      "q": "What does the 30-day money-back guarantee cover?",
+      "opts": [
+        "Partial refund if leads don't convert",
+        "Credit toward next month if scans are low",
+        "Full refund if ghost data and leads aren't generated within 30 days",
+        "Refund only if zero QR scans occur"
+      ],
+      "a": 2,
+      "ex": "Full refund, no questions asked, if the system doesn't generate ghost data and leads within 30 days."
+    },
+    {
+      "q": "How does QR Buddy fundamentally differ from a CRM?",
+      "opts": [
+        "QR Buddy is a CRM with QR code features",
+        "QR Buddy replaces the CRM",
+        "QR Buddy integrates inside existing CRMs",
+        "QR Buddy sits IN FRONT of the CRM \u2014 it's the intent capture layer before a lead enters the CRM"
+      ],
+      "a": 3,
+      "ex": "QR Buddy is NOT a CRM. It captures intent before the lead hits the CRM \u2014 so the agent already knows what matters to that buyer."
+    },
+    {
+      "q": "When a buyer taps 'Book a Showing' on Home Spotlight, what happens?",
+      "opts": [
+        "Connected to agent by phone",
+        "Lead form appears \u2014 buyer enters name/phone and receives 4-digit OTP to verify",
+        "Automated email sent to agent",
+        "Redirected to agent's Zillow profile"
+      ],
+      "a": 1,
+      "ex": "High-intent action triggers the lead form. Buyer enters name/phone, receives OTP, confirms \u2014 all ghost data stitches to their identity."
+    },
+    {
+      "q": "What does Agent Spotlight show buyers?",
+      "opts": [
+        "Agent's commission rates",
+        "All of the agent's other active listings",
+        "Agent bio and reviews only",
+        "Lead statistics and conversion rates"
+      ],
+      "a": 1,
+      "ex": "Agent Spotlight cross-promotes the agent's full active listing portfolio with every QR scan."
+    },
+    {
+      "q": "How does the QR Buddy sign physically attach to existing yard signs?",
+      "opts": [
+        "Magnetic strips",
+        "Replaces existing sign on new post",
+        "12\u00d716 undersign that hangs below via S-hooks \u2014 printable at Staples",
+        "Clips to side of existing sign frame"
+      ],
+      "a": 2,
+      "ex": "12\u00d716 undersign, attaches via S-hooks below existing brokerage signs. No reprinting. Same-day print at Staples."
+    },
+    {
+      "q": "What does 'Speed to Lead' mean in the QR Buddy context?",
+      "opts": [
+        "How fast Home Spotlight loads",
+        "Time from alert to agent response",
+        "Getting a buyer from QR scan to showing request as fast as possible",
+        "How quickly MLS data updates"
+      ],
+      "a": 2,
+      "ex": "Speed to Lead: minimize friction from the moment a buyer scans to the moment they raise their hand for a showing."
+    },
+    {
+      "q": "What does a buyer experience FIRST when they scan the QR code?",
+      "opts": [
+        "A login screen",
+        "A call prompt to contact the agent",
+        "Home Spotlight \u2014 mobile-optimized property page, no login required",
+        "A Zillow redirect"
+      ],
+      "a": 2,
+      "ex": "Home Spotlight loads instantly \u2014 no login, no app download. Photos, specs, SAGE AI, calculator, and lead capture."
+    },
+    {
+      "q": "What URL do you use to close the deal on the call?",
+      "opts": [
+        "realty.qrbuddy.ai",
+        "qrbuddy.io/pricing",
+        "aisoldhome.com",
+        "app.qrbuddyrealty.com"
+      ],
+      "a": 2,
+      "ex": "aisoldhome.com is the live pricing page. Navigate prospects there during the call and walk through plans together."
+    },
+    {
+      "q": "What is the 90-Day Sequence and is it in base pricing?",
+      "opts": [
+        "MLS sync protocol; included",
+        "Preset SMS nurture sequence for opted-in leads; optional add-on NOT included in base",
+        "Automated email follow-up; included",
+        "90-day onboarding program; in 6-month plan only"
+      ],
+      "a": 1,
+      "ex": "90-Day Sequence is preset SMS messages to opted-in leads. Optional add-on \u2014 not part of base pricing."
+    },
+    {
+      "q": "How does Ghost Data benefit a SELLER (listing client)?",
+      "opts": [
+        "Auto-adjusts listing price",
+        "Connects buyers directly to sellers",
+        "Weekly behavioral reports (which photos buyers love, where they lose interest) \u2014 huge differentiator at listing appointments",
+        "Boosts Zillow visibility score"
+      ],
+      "a": 2,
+      "ex": "Agents deliver weekly seller reports: scan counts, photo interest, drop-off points. Massive listing appointment differentiator."
+    }
+  ],
+  "quiz_open": [
+    {
+      "q": "Explain ghost data in your own words as if a realtor just asked: 'What exactly are you tracking before someone contacts me?'"
+    },
+    {
+      "q": "A realtor says: 'I don't want another CRM. I'm already overwhelmed with tools.' How do you respond? Give your full answer."
+    },
+    {
+      "q": "A realtor asks: 'How does this make me more valuable to my sellers?' Give your complete answer."
+    }
+  ]
+}
